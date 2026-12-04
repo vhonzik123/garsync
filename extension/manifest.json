@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "GarSync – Send Mapy.com routes to Garmin",
   "short_name": "GarSync",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Send a route from Mapy.com to Garmin Connect and your Garmin watch or bike computer in one click. Unofficial add-on.",
   "minimum_chrome_version": "111",
   "icons": {
