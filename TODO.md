@@ -15,11 +15,12 @@
 - [x] 5. Tlačítko v `#pathcontent`, `loadItem`, `openDialog(load)`, zkouška v prohlížeči
 - [x] 6. README
 - [x] 7. Sestavení
-- [ ] 8. Zkouška na skutečném účtu (uživatel); potom upravit v README větu o neověření
+- [x] 8. Zkouška na skutečném účtu (uživatel), věta v README upravena
 
 ## K rozhodnutí
 - [ ] `store/privacy-policy.html` neuvádí technické údaje o připojení ke Garminu, které doplněk ukládá (starší stav z originálu)
-- [ ] Poslat návrh autorovi originálu (podklady v místní složce `upstream-proposal/`, mimo git)
+- [x] Větev `imported-routes` pro pull request
+- [ ] Otevřít pull request autorovi originálu (uživatel)
 
 ## Verze 1.0.3
 - [x] Zvýšit verzi, otestovat, sestavit

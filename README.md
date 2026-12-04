@@ -66,7 +66,7 @@ The extension sends data nowhere else and stores data only in the browser: your 
 - Garmin has no public API for individuals, so the extension relies on the internal endpoints of the Garmin Connect website. If Garmin changes them, the extension needs an update.
 - The route has to be open in the Mapy.com route planner (the panel with Save / Share / Export), or be a saved or imported route whose detail is open in My Maps.
 - Items saved in My Maps as an activity (track), which Mapy.com offers for GPX files with time data, and measurements are not supported.
-- Support for routes from My Maps has not yet been verified with a real signed-in Mapy.com account. It has only been tried with a made-up test item in Chromium-based browsers, not in Firefox.
+- Support for routes from My Maps has been tried in Chromium-based browsers only, not in Firefox.
 - Public transport routes are not supported.
 
 ## Building and publishing

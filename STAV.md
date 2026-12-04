@@ -1,6 +1,6 @@
 # Kde jsme a jak navázat
 
-Stav k 4. 12. 2026: **verze 1.0.3 (trasy importované do Moje Mapy) je sestavená a ve forku, čeká na zkoušku na skutečném účtu.**
+Stav k 4. 12. 2026: **verze 1.0.3 (trasy importované do Moje Mapy) je ve forku a uživatel ji vyzkoušel; čeká na odeslání pull requestu autorovi originálu.**
 
 ## Co kde je
 
@@ -8,14 +8,14 @@ Stav k 4. 12. 2026: **verze 1.0.3 (trasy importované do Moje Mapy) je sestaven�
 |---|---|
 | Repozitář | fork <https://github.com/vhonzik123/garsync>, větev `main`; originál je `upstream` |
 | Sestavení | `dist/chrome`, `dist/edge`, `dist/firefox`, `dist/test` a zipy 1.0.3 (mimo git); postup v [TECHNICKY_NAVRH.md](TECHNICKY_NAVRH.md) |
-| Návrh pro autora originálu | místní složka `upstream-proposal/` (mimo git), neodeslaný |
-| Ověřeno | testy 4/4; skutečná Mapy.com se smyšlenou trasou: Chrome s vloženými skripty (i tlačítko a dialog v plánovači) a Edge s načteným rozšířením |
-| Neověřeno | export skutečné trasy z přihlášeného účtu, odeslání do Garminu, Firefox, skutečné rozšíření v Chrome |
+| Větev pro autora | `imported-routes` ve forku: originál `6dcd15e` a jeden commit jen s kódem a testy |
+| Návrh pro autora originálu | text a obrázky v místní složce `upstream-proposal/` (mimo git) |
+| Ověřeno | testy 4/4; zkoušky v anonymním prohlížeči se smyšlenou trasou; zkouška uživatele (4. 12., rozsah nezapsaný) |
+| Neověřeno | Firefox |
 
 ## Čeká na uživatele
 
-1. Zkouška (TODO, krok 8): vypnout GarSync z obchodu, načíst `dist/chrome` přes *Načíst rozbalené*, otevřít importovanou trasu v Moje Mapy, odeslat. Zkontrolovat název, délku, hodinky a že se nic neuložilo do Stažených; potom i naplánovanou, uloženou a sdílenou trasu.
-2. Po zkoušce rozhodnout o odeslání návrhu autorovi.
+1. Otevřít pull request: <https://github.com/jhnngrg/garsync/compare/main...vhonzik123:garsync:imported-routes>, text z `upstream-proposal/PODNET.md`.
 
 ## Další kroky
 
